@@ -82,6 +82,15 @@ Inside the output folder for that dataset, the script creates:
 - `column_summary.csv`: table of column details
 - `charts/`: saved PNG charts
 
+## Included Sample Outputs
+
+This repository already includes two final sample output folders for reference:
+
+- `outputs/AB_NYC_2019_chart_update_v2b`: final Airbnb NYC sample output
+- `outputs/matches`: final matches dataset output
+
+These folders show the kind of reports, summaries, and charts the analyzer creates.
+
 ## Reusable Python Function
 
 You can also use the script inside Python code or inside a notebook:
