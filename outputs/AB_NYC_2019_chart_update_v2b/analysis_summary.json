@@ -1,0 +1,722 @@
+{
+  "dataset_overview": {
+    "rows": 48895,
+    "columns": 16,
+    "total_cells": 782320,
+    "duplicate_rows": 0
+  },
+  "source_metadata": {
+    "source_path": "C:\\Users\\shash\\Downloads\\archive.zip",
+    "source_name": "archive.zip",
+    "source_type": ".zip",
+    "zip_member": "AB_NYC_2019.csv"
+  },
+  "converted_datetime_columns": [
+    "last_review"
+  ],
+  "column_summary": [
+    {
+      "column_name": "id",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 48895,
+      "mean": 19017143.2362,
+      "median": 19677284.0,
+      "min": 2539,
+      "max": 36487245,
+      "top_values": null
+    },
+    {
+      "column_name": "name",
+      "data_type": "object",
+      "inferred_role": "text",
+      "non_null_values": 48879,
+      "missing_values": 16,
+      "unique_values": 47905,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Hillside Hotel",
+          "count": 18
+        },
+        {
+          "value": "Home away from home",
+          "count": 17
+        },
+        {
+          "value": "Missing",
+          "count": 16
+        },
+        {
+          "value": "New york Multi-unit building",
+          "count": 16
+        },
+        {
+          "value": "Brooklyn Apartment",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "column_name": "host_id",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 37457,
+      "mean": 67620010.6466,
+      "median": 30793816.0,
+      "min": 2438,
+      "max": 274321313,
+      "top_values": null
+    },
+    {
+      "column_name": "host_name",
+      "data_type": "object",
+      "inferred_role": "text",
+      "non_null_values": 48874,
+      "missing_values": 21,
+      "unique_values": 11452,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Michael",
+          "count": 417
+        },
+        {
+          "value": "David",
+          "count": 403
+        },
+        {
+          "value": "Sonder (NYC)",
+          "count": 327
+        },
+        {
+          "value": "John",
+          "count": 294
+        },
+        {
+          "value": "Alex",
+          "count": 279
+        }
+      ]
+    },
+    {
+      "column_name": "neighbourhood_group",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 5,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Manhattan",
+          "count": 21661
+        },
+        {
+          "value": "Brooklyn",
+          "count": 20104
+        },
+        {
+          "value": "Queens",
+          "count": 5666
+        },
+        {
+          "value": "Bronx",
+          "count": 1091
+        },
+        {
+          "value": "Staten Island",
+          "count": 373
+        }
+      ]
+    },
+    {
+      "column_name": "neighbourhood",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 221,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Williamsburg",
+          "count": 3920
+        },
+        {
+          "value": "Bedford-Stuyvesant",
+          "count": 3714
+        },
+        {
+          "value": "Harlem",
+          "count": 2658
+        },
+        {
+          "value": "Bushwick",
+          "count": 2465
+        },
+        {
+          "value": "Upper West Side",
+          "count": 1971
+        }
+      ]
+    },
+    {
+      "column_name": "latitude",
+      "data_type": "float64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 19048,
+      "mean": 40.7289,
+      "median": 40.7231,
+      "min": 40.4998,
+      "max": 40.9131,
+      "top_values": null
+    },
+    {
+      "column_name": "longitude",
+      "data_type": "float64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 14718,
+      "mean": -73.9522,
+      "median": -73.9557,
+      "min": -74.2444,
+      "max": -73.713,
+      "top_values": null
+    },
+    {
+      "column_name": "room_type",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 3,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Entire home/apt",
+          "count": 25409
+        },
+        {
+          "value": "Private room",
+          "count": 22326
+        },
+        {
+          "value": "Shared room",
+          "count": 1160
+        }
+      ]
+    },
+    {
+      "column_name": "price",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 674,
+      "mean": 152.7207,
+      "median": 106.0,
+      "min": 0,
+      "max": 10000,
+      "top_values": null
+    },
+    {
+      "column_name": "minimum_nights",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 109,
+      "mean": 7.03,
+      "median": 3.0,
+      "min": 1,
+      "max": 1250,
+      "top_values": null
+    },
+    {
+      "column_name": "number_of_reviews",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 394,
+      "mean": 23.2745,
+      "median": 5.0,
+      "min": 0,
+      "max": 629,
+      "top_values": null
+    },
+    {
+      "column_name": "last_review",
+      "data_type": "datetime64[ns]",
+      "inferred_role": "datetime",
+      "non_null_values": 38843,
+      "missing_values": 10052,
+      "unique_values": 1764,
+      "mean": null,
+      "median": null,
+      "min": "2011-03-28T00:00:00",
+      "max": "2019-07-08T00:00:00",
+      "top_values": null
+    },
+    {
+      "column_name": "reviews_per_month",
+      "data_type": "float64",
+      "inferred_role": "numeric",
+      "non_null_values": 38843,
+      "missing_values": 10052,
+      "unique_values": 937,
+      "mean": 1.3732,
+      "median": 0.72,
+      "min": 0.01,
+      "max": 58.5,
+      "top_values": null
+    },
+    {
+      "column_name": "calculated_host_listings_count",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 47,
+      "mean": 7.144,
+      "median": 1.0,
+      "min": 1,
+      "max": 327,
+      "top_values": null
+    },
+    {
+      "column_name": "availability_365",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 48895,
+      "missing_values": 0,
+      "unique_values": 366,
+      "mean": 112.7813,
+      "median": 45.0,
+      "min": 0,
+      "max": 365,
+      "top_values": null
+    }
+  ],
+  "missing_values_by_column": {
+    "id": 0,
+    "name": 16,
+    "host_id": 0,
+    "host_name": 21,
+    "neighbourhood_group": 0,
+    "neighbourhood": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "room_type": 0,
+    "price": 0,
+    "minimum_nights": 0,
+    "number_of_reviews": 0,
+    "last_review": 10052,
+    "reviews_per_month": 10052,
+    "calculated_host_listings_count": 0,
+    "availability_365": 0
+  },
+  "unique_values_by_column": {
+    "id": 48895,
+    "name": 47905,
+    "host_id": 37457,
+    "host_name": 11452,
+    "neighbourhood_group": 5,
+    "neighbourhood": 221,
+    "latitude": 19048,
+    "longitude": 14718,
+    "room_type": 3,
+    "price": 674,
+    "minimum_nights": 109,
+    "number_of_reviews": 394,
+    "last_review": 1764,
+    "reviews_per_month": 937,
+    "calculated_host_listings_count": 47,
+    "availability_365": 366
+  },
+  "numeric_patterns": [
+    {
+      "column_name": "id",
+      "mean": 19017143.2362,
+      "median": 19677284.0,
+      "std_dev": 10983108.3856,
+      "min": 2539,
+      "max": 36487245,
+      "zero_values": 0,
+      "outlier_count_iqr": 0
+    },
+    {
+      "column_name": "host_id",
+      "mean": 67620010.6466,
+      "median": 30793816.0,
+      "std_dev": 78610967.0327,
+      "min": 2438,
+      "max": 274321313,
+      "zero_values": 0,
+      "outlier_count_iqr": 1526
+    },
+    {
+      "column_name": "latitude",
+      "mean": 40.7289,
+      "median": 40.7231,
+      "std_dev": 0.0545,
+      "min": 40.4998,
+      "max": 40.9131,
+      "zero_values": 0,
+      "outlier_count_iqr": 425
+    },
+    {
+      "column_name": "longitude",
+      "mean": -73.9522,
+      "median": -73.9557,
+      "std_dev": 0.0462,
+      "min": -74.2444,
+      "max": -73.713,
+      "zero_values": 0,
+      "outlier_count_iqr": 2833
+    },
+    {
+      "column_name": "price",
+      "mean": 152.7207,
+      "median": 106.0,
+      "std_dev": 240.1542,
+      "min": 0,
+      "max": 10000,
+      "zero_values": 11,
+      "outlier_count_iqr": 2972
+    },
+    {
+      "column_name": "minimum_nights",
+      "mean": 7.03,
+      "median": 3.0,
+      "std_dev": 20.5105,
+      "min": 1,
+      "max": 1250,
+      "zero_values": 0,
+      "outlier_count_iqr": 6607
+    },
+    {
+      "column_name": "number_of_reviews",
+      "mean": 23.2745,
+      "median": 5.0,
+      "std_dev": 44.5506,
+      "min": 0,
+      "max": 629,
+      "zero_values": 10052,
+      "outlier_count_iqr": 6021
+    },
+    {
+      "column_name": "reviews_per_month",
+      "mean": 1.3732,
+      "median": 0.72,
+      "std_dev": 1.6804,
+      "min": 0.01,
+      "max": 58.5,
+      "zero_values": 0,
+      "outlier_count_iqr": 1793
+    },
+    {
+      "column_name": "calculated_host_listings_count",
+      "mean": 7.144,
+      "median": 1.0,
+      "std_dev": 32.9525,
+      "min": 1,
+      "max": 327,
+      "zero_values": 0,
+      "outlier_count_iqr": 7081
+    },
+    {
+      "column_name": "availability_365",
+      "mean": 112.7813,
+      "median": 45.0,
+      "std_dev": 131.6223,
+      "min": 0,
+      "max": 365,
+      "zero_values": 17533,
+      "outlier_count_iqr": 0
+    }
+  ],
+  "categorical_patterns": [
+    {
+      "column_name": "room_type",
+      "unique_values": 3,
+      "top_values": [
+        {
+          "value": "Entire home/apt",
+          "count": 25409
+        },
+        {
+          "value": "Private room",
+          "count": 22326
+        },
+        {
+          "value": "Shared room",
+          "count": 1160
+        }
+      ]
+    },
+    {
+      "column_name": "neighbourhood_group",
+      "unique_values": 5,
+      "top_values": [
+        {
+          "value": "Manhattan",
+          "count": 21661
+        },
+        {
+          "value": "Brooklyn",
+          "count": 20104
+        },
+        {
+          "value": "Queens",
+          "count": 5666
+        },
+        {
+          "value": "Bronx",
+          "count": 1091
+        },
+        {
+          "value": "Staten Island",
+          "count": 373
+        }
+      ]
+    },
+    {
+      "column_name": "neighbourhood",
+      "unique_values": 221,
+      "top_values": [
+        {
+          "value": "Williamsburg",
+          "count": 3920
+        },
+        {
+          "value": "Bedford-Stuyvesant",
+          "count": 3714
+        },
+        {
+          "value": "Harlem",
+          "count": 2658
+        },
+        {
+          "value": "Bushwick",
+          "count": 2465
+        },
+        {
+          "value": "Upper West Side",
+          "count": 1971
+        }
+      ]
+    },
+    {
+      "column_name": "host_name",
+      "unique_values": 11452,
+      "top_values": [
+        {
+          "value": "Michael",
+          "count": 417
+        },
+        {
+          "value": "David",
+          "count": 403
+        },
+        {
+          "value": "Sonder (NYC)",
+          "count": 327
+        },
+        {
+          "value": "John",
+          "count": 294
+        },
+        {
+          "value": "Alex",
+          "count": 279
+        }
+      ]
+    },
+    {
+      "column_name": "name",
+      "unique_values": 47905,
+      "top_values": [
+        {
+          "value": "Hillside Hotel",
+          "count": 18
+        },
+        {
+          "value": "Home away from home",
+          "count": 17
+        },
+        {
+          "value": "Missing",
+          "count": 16
+        },
+        {
+          "value": "New york Multi-unit building",
+          "count": 16
+        },
+        {
+          "value": "Brooklyn Apartment",
+          "count": 12
+        }
+      ]
+    }
+  ],
+  "datetime_patterns": [
+    {
+      "column_name": "last_review",
+      "start": "2011-03-28T00:00:00",
+      "end": "2019-07-08T00:00:00",
+      "non_null_values": 38843,
+      "unique_dates": 1764
+    }
+  ],
+  "strongest_correlations": [
+    {
+      "column_a": "reviews_per_month",
+      "column_b": "number_of_reviews",
+      "correlation": 0.5499
+    },
+    {
+      "column_a": "calculated_host_listings_count",
+      "column_b": "availability_365",
+      "correlation": 0.2257
+    },
+    {
+      "column_a": "reviews_per_month",
+      "column_b": "availability_365",
+      "correlation": 0.1858
+    },
+    {
+      "column_a": "number_of_reviews",
+      "column_b": "availability_365",
+      "correlation": 0.172
+    },
+    {
+      "column_a": "price",
+      "column_b": "longitude",
+      "correlation": -0.15
+    },
+    {
+      "column_a": "reviews_per_month",
+      "column_b": "longitude",
+      "correlation": 0.1459
+    },
+    {
+      "column_a": "minimum_nights",
+      "column_b": "availability_365",
+      "correlation": 0.1443
+    },
+    {
+      "column_a": "calculated_host_listings_count",
+      "column_b": "minimum_nights",
+      "correlation": 0.128
+    },
+    {
+      "column_a": "reviews_per_month",
+      "column_b": "minimum_nights",
+      "correlation": -0.1217
+    },
+    {
+      "column_a": "calculated_host_listings_count",
+      "column_b": "longitude",
+      "correlation": -0.1147
+    }
+  ],
+  "visualizations": [
+    {
+      "chart_type": "bar",
+      "status": "created",
+      "column": "room_type",
+      "metric": "price",
+      "aggregation": "mean",
+      "title": "Average price by room_type",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\AB_NYC_2019_chart_update_v2b\\charts\\bar_chart.png"
+    },
+    {
+      "chart_type": "pie",
+      "status": "created",
+      "column": "neighbourhood_group",
+      "metric": "record_share",
+      "aggregation": "count",
+      "title": "Share of records by neighbourhood_group",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\AB_NYC_2019_chart_update_v2b\\charts\\pie_chart.png"
+    },
+    {
+      "chart_type": "line",
+      "status": "created",
+      "column": "last_review",
+      "metric": "reviews_per_month",
+      "aggregation": "mean",
+      "title": "Average reviews_per_month over time using last_review",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\AB_NYC_2019_chart_update_v2b\\charts\\line_chart.png"
+    },
+    {
+      "chart_type": "scatter",
+      "status": "created",
+      "columns": [
+        "reviews_per_month",
+        "number_of_reviews"
+      ],
+      "metric": [
+        "reviews_per_month",
+        "number_of_reviews"
+      ],
+      "title": "number_of_reviews versus reviews_per_month",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\AB_NYC_2019_chart_update_v2b\\charts\\scatter_plot.png"
+    },
+    {
+      "chart_type": "histogram",
+      "status": "created",
+      "column": "calculated_host_listings_count",
+      "metric": "calculated_host_listings_count",
+      "title": "Distribution of calculated_host_listings_count",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\AB_NYC_2019_chart_update_v2b\\charts\\histogram.png"
+    },
+    {
+      "chart_type": "box",
+      "status": "created",
+      "column": "minimum_nights",
+      "group_by": "room_type",
+      "metric": "minimum_nights",
+      "title": "Distribution of minimum_nights across room_type",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\AB_NYC_2019_chart_update_v2b\\charts\\box_plot.png"
+    },
+    {
+      "chart_type": "heatmap",
+      "status": "created",
+      "columns": [
+        "reviews_per_month",
+        "price",
+        "number_of_reviews",
+        "calculated_host_listings_count",
+        "minimum_nights",
+        "availability_365",
+        "longitude",
+        "latitude"
+      ],
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\AB_NYC_2019_chart_update_v2b\\charts\\correlation_heatmap.png"
+    }
+  ]
+}

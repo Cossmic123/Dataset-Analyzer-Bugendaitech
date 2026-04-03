@@ -1,0 +1,19 @@
+column_name,data_type,inferred_role,non_null_values,missing_values,unique_values,mean,median,min,max,top_values
+id,int64,numeric,636,0,636,318.5,318.5,1.0,636.0,
+season,int64,numeric,636,0,10,2012.4906,2012.0,2008.0,2017.0,
+city,object,categorical,629,7,30,,,,,"[{'value': 'Mumbai', 'count': 85}, {'value': 'Bangalore', 'count': 66}, {'value': 'Kolkata', 'count': 61}, {'value': 'Delhi', 'count': 60}, {'value': 'Hyderabad', 'count': 49}]"
+date,object,text,636,0,450,,,,,"[{'value': '21/05/16', 'count': 2}, {'value': '22/05/16', 'count': 2}, {'value': '14/05/16', 'count': 2}, {'value': '15/05/16', 'count': 2}, {'value': '1/5/2016', 'count': 2}]"
+team1,object,categorical,636,0,14,,,,,"[{'value': 'Mumbai Indians', 'count': 82}, {'value': 'Kings XI Punjab', 'count': 77}, {'value': 'Chennai Super Kings', 'count': 77}, {'value': 'Royal Challengers Bangalore', 'count': 70}, {'value': 'Kolkata Knight Riders', 'count': 68}]"
+team2,object,categorical,636,0,14,,,,,"[{'value': 'Delhi Daredevils', 'count': 84}, {'value': 'Royal Challengers Bangalore', 'count': 82}, {'value': 'Kolkata Knight Riders', 'count': 80}, {'value': 'Mumbai Indians', 'count': 75}, {'value': 'Kings XI Punjab', 'count': 71}]"
+toss_winner,object,categorical,636,0,14,,,,,"[{'value': 'Mumbai Indians', 'count': 85}, {'value': 'Kolkata Knight Riders', 'count': 78}, {'value': 'Delhi Daredevils', 'count': 72}, {'value': 'Royal Challengers Bangalore', 'count': 70}, {'value': 'Kings XI Punjab', 'count': 68}]"
+toss_decision,object,categorical,636,0,2,,,,,"[{'value': 'field', 'count': 363}, {'value': 'bat', 'count': 273}]"
+result,object,categorical,636,0,3,,,,,"[{'value': 'normal', 'count': 626}, {'value': 'tie', 'count': 7}, {'value': 'no result', 'count': 3}]"
+dl_applied,int64,numeric,636,0,2,0.0252,0.0,0.0,1.0,
+winner,object,categorical,633,3,14,,,,,"[{'value': 'Mumbai Indians', 'count': 92}, {'value': 'Chennai Super Kings', 'count': 79}, {'value': 'Kolkata Knight Riders', 'count': 77}, {'value': 'Royal Challengers Bangalore', 'count': 73}, {'value': 'Kings XI Punjab', 'count': 70}]"
+win_by_runs,int64,numeric,636,0,86,13.6824,0.0,0.0,146.0,
+win_by_wickets,int64,numeric,636,0,11,3.3726,4.0,0.0,10.0,
+player_of_match,object,text,633,3,201,,,,,"[{'value': 'CH Gayle', 'count': 18}, {'value': 'YK Pathan', 'count': 16}, {'value': 'DA Warner', 'count': 15}, {'value': 'AB de Villiers', 'count': 15}, {'value': 'SK Raina', 'count': 14}]"
+venue,object,text,636,0,35,,,,,"[{'value': 'M Chinnaswamy Stadium', 'count': 66}, {'value': 'Eden Gardens', 'count': 61}, {'value': 'Feroz Shah Kotla', 'count': 60}, {'value': 'Wankhede Stadium', 'count': 57}, {'value': 'Rajiv Gandhi International Stadium, Uppal', 'count': 49}]"
+umpire1,object,text,635,1,44,,,,,"[{'value': 'HDPK Dharmasena', 'count': 73}, {'value': 'Asad Rauf', 'count': 51}, {'value': 'AK Chaudhary', 'count': 43}, {'value': 'Aleem Dar', 'count': 38}, {'value': 'BF Bowden', 'count': 37}]"
+umpire2,object,text,635,1,45,,,,,"[{'value': 'SJA Taufel', 'count': 54}, {'value': 'C Shamshuddin', 'count': 50}, {'value': 'S Ravi', 'count': 49}, {'value': 'RJ Tucker', 'count': 38}, {'value': 'CK Nandan', 'count': 36}]"
+umpire3,float64,numeric,0,636,0,,,,,

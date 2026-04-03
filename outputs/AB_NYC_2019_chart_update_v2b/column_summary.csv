@@ -1,0 +1,17 @@
+column_name,data_type,inferred_role,non_null_values,missing_values,unique_values,mean,median,min,max,top_values
+id,int64,numeric,48895,0,48895,19017143.2362,19677284.0,2539,36487245,
+name,object,text,48879,16,47905,,,,,"[{'value': 'Hillside Hotel', 'count': 18}, {'value': 'Home away from home', 'count': 17}, {'value': 'Missing', 'count': 16}, {'value': 'New york Multi-unit building', 'count': 16}, {'value': 'Brooklyn Apartment', 'count': 12}]"
+host_id,int64,numeric,48895,0,37457,67620010.6466,30793816.0,2438,274321313,
+host_name,object,text,48874,21,11452,,,,,"[{'value': 'Michael', 'count': 417}, {'value': 'David', 'count': 403}, {'value': 'Sonder (NYC)', 'count': 327}, {'value': 'John', 'count': 294}, {'value': 'Alex', 'count': 279}]"
+neighbourhood_group,object,categorical,48895,0,5,,,,,"[{'value': 'Manhattan', 'count': 21661}, {'value': 'Brooklyn', 'count': 20104}, {'value': 'Queens', 'count': 5666}, {'value': 'Bronx', 'count': 1091}, {'value': 'Staten Island', 'count': 373}]"
+neighbourhood,object,categorical,48895,0,221,,,,,"[{'value': 'Williamsburg', 'count': 3920}, {'value': 'Bedford-Stuyvesant', 'count': 3714}, {'value': 'Harlem', 'count': 2658}, {'value': 'Bushwick', 'count': 2465}, {'value': 'Upper West Side', 'count': 1971}]"
+latitude,float64,numeric,48895,0,19048,40.7289,40.7231,40.4998,40.9131,
+longitude,float64,numeric,48895,0,14718,-73.9522,-73.9557,-74.2444,-73.713,
+room_type,object,categorical,48895,0,3,,,,,"[{'value': 'Entire home/apt', 'count': 25409}, {'value': 'Private room', 'count': 22326}, {'value': 'Shared room', 'count': 1160}]"
+price,int64,numeric,48895,0,674,152.7207,106.0,0,10000,
+minimum_nights,int64,numeric,48895,0,109,7.03,3.0,1,1250,
+number_of_reviews,int64,numeric,48895,0,394,23.2745,5.0,0,629,
+last_review,datetime64[ns],datetime,38843,10052,1764,,,2011-03-28T00:00:00,2019-07-08T00:00:00,
+reviews_per_month,float64,numeric,38843,10052,937,1.3732,0.72,0.01,58.5,
+calculated_host_listings_count,int64,numeric,48895,0,47,7.144,1.0,1,327,
+availability_365,int64,numeric,48895,0,366,112.7813,45.0,0,365,

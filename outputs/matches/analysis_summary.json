@@ -1,0 +1,937 @@
+{
+  "dataset_overview": {
+    "rows": 636,
+    "columns": 18,
+    "total_cells": 11448,
+    "duplicate_rows": 0
+  },
+  "source_metadata": {
+    "source_path": "C:\\Users\\shash\\Downloads\\matches.csv",
+    "source_name": "matches.csv",
+    "source_type": ".csv"
+  },
+  "converted_datetime_columns": [],
+  "column_summary": [
+    {
+      "column_name": "id",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 636,
+      "mean": 318.5,
+      "median": 318.5,
+      "min": 1,
+      "max": 636,
+      "top_values": null
+    },
+    {
+      "column_name": "season",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 10,
+      "mean": 2012.4906,
+      "median": 2012.0,
+      "min": 2008,
+      "max": 2017,
+      "top_values": null
+    },
+    {
+      "column_name": "city",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 629,
+      "missing_values": 7,
+      "unique_values": 30,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Mumbai",
+          "count": 85
+        },
+        {
+          "value": "Bangalore",
+          "count": 66
+        },
+        {
+          "value": "Kolkata",
+          "count": 61
+        },
+        {
+          "value": "Delhi",
+          "count": 60
+        },
+        {
+          "value": "Hyderabad",
+          "count": 49
+        }
+      ]
+    },
+    {
+      "column_name": "date",
+      "data_type": "object",
+      "inferred_role": "text",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 450,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "21/05/16",
+          "count": 2
+        },
+        {
+          "value": "22/05/16",
+          "count": 2
+        },
+        {
+          "value": "14/05/16",
+          "count": 2
+        },
+        {
+          "value": "15/05/16",
+          "count": 2
+        },
+        {
+          "value": "1/5/2016",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "column_name": "team1",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 14,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Mumbai Indians",
+          "count": 82
+        },
+        {
+          "value": "Kings XI Punjab",
+          "count": 77
+        },
+        {
+          "value": "Chennai Super Kings",
+          "count": 77
+        },
+        {
+          "value": "Royal Challengers Bangalore",
+          "count": 70
+        },
+        {
+          "value": "Kolkata Knight Riders",
+          "count": 68
+        }
+      ]
+    },
+    {
+      "column_name": "team2",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 14,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Delhi Daredevils",
+          "count": 84
+        },
+        {
+          "value": "Royal Challengers Bangalore",
+          "count": 82
+        },
+        {
+          "value": "Kolkata Knight Riders",
+          "count": 80
+        },
+        {
+          "value": "Mumbai Indians",
+          "count": 75
+        },
+        {
+          "value": "Kings XI Punjab",
+          "count": 71
+        }
+      ]
+    },
+    {
+      "column_name": "toss_winner",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 14,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Mumbai Indians",
+          "count": 85
+        },
+        {
+          "value": "Kolkata Knight Riders",
+          "count": 78
+        },
+        {
+          "value": "Delhi Daredevils",
+          "count": 72
+        },
+        {
+          "value": "Royal Challengers Bangalore",
+          "count": 70
+        },
+        {
+          "value": "Kings XI Punjab",
+          "count": 68
+        }
+      ]
+    },
+    {
+      "column_name": "toss_decision",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 2,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "field",
+          "count": 363
+        },
+        {
+          "value": "bat",
+          "count": 273
+        }
+      ]
+    },
+    {
+      "column_name": "result",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 3,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "normal",
+          "count": 626
+        },
+        {
+          "value": "tie",
+          "count": 7
+        },
+        {
+          "value": "no result",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "column_name": "dl_applied",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 2,
+      "mean": 0.0252,
+      "median": 0.0,
+      "min": 0,
+      "max": 1,
+      "top_values": null
+    },
+    {
+      "column_name": "winner",
+      "data_type": "object",
+      "inferred_role": "categorical",
+      "non_null_values": 633,
+      "missing_values": 3,
+      "unique_values": 14,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "Mumbai Indians",
+          "count": 92
+        },
+        {
+          "value": "Chennai Super Kings",
+          "count": 79
+        },
+        {
+          "value": "Kolkata Knight Riders",
+          "count": 77
+        },
+        {
+          "value": "Royal Challengers Bangalore",
+          "count": 73
+        },
+        {
+          "value": "Kings XI Punjab",
+          "count": 70
+        }
+      ]
+    },
+    {
+      "column_name": "win_by_runs",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 86,
+      "mean": 13.6824,
+      "median": 0.0,
+      "min": 0,
+      "max": 146,
+      "top_values": null
+    },
+    {
+      "column_name": "win_by_wickets",
+      "data_type": "int64",
+      "inferred_role": "numeric",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 11,
+      "mean": 3.3726,
+      "median": 4.0,
+      "min": 0,
+      "max": 10,
+      "top_values": null
+    },
+    {
+      "column_name": "player_of_match",
+      "data_type": "object",
+      "inferred_role": "text",
+      "non_null_values": 633,
+      "missing_values": 3,
+      "unique_values": 201,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "CH Gayle",
+          "count": 18
+        },
+        {
+          "value": "YK Pathan",
+          "count": 16
+        },
+        {
+          "value": "DA Warner",
+          "count": 15
+        },
+        {
+          "value": "AB de Villiers",
+          "count": 15
+        },
+        {
+          "value": "SK Raina",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "column_name": "venue",
+      "data_type": "object",
+      "inferred_role": "text",
+      "non_null_values": 636,
+      "missing_values": 0,
+      "unique_values": 35,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "M Chinnaswamy Stadium",
+          "count": 66
+        },
+        {
+          "value": "Eden Gardens",
+          "count": 61
+        },
+        {
+          "value": "Feroz Shah Kotla",
+          "count": 60
+        },
+        {
+          "value": "Wankhede Stadium",
+          "count": 57
+        },
+        {
+          "value": "Rajiv Gandhi International Stadium, Uppal",
+          "count": 49
+        }
+      ]
+    },
+    {
+      "column_name": "umpire1",
+      "data_type": "object",
+      "inferred_role": "text",
+      "non_null_values": 635,
+      "missing_values": 1,
+      "unique_values": 44,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "HDPK Dharmasena",
+          "count": 73
+        },
+        {
+          "value": "Asad Rauf",
+          "count": 51
+        },
+        {
+          "value": "AK Chaudhary",
+          "count": 43
+        },
+        {
+          "value": "Aleem Dar",
+          "count": 38
+        },
+        {
+          "value": "BF Bowden",
+          "count": 37
+        }
+      ]
+    },
+    {
+      "column_name": "umpire2",
+      "data_type": "object",
+      "inferred_role": "text",
+      "non_null_values": 635,
+      "missing_values": 1,
+      "unique_values": 45,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": [
+        {
+          "value": "SJA Taufel",
+          "count": 54
+        },
+        {
+          "value": "C Shamshuddin",
+          "count": 50
+        },
+        {
+          "value": "S Ravi",
+          "count": 49
+        },
+        {
+          "value": "RJ Tucker",
+          "count": 38
+        },
+        {
+          "value": "CK Nandan",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "column_name": "umpire3",
+      "data_type": "float64",
+      "inferred_role": "numeric",
+      "non_null_values": 0,
+      "missing_values": 636,
+      "unique_values": 0,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "top_values": null
+    }
+  ],
+  "missing_values_by_column": {
+    "id": 0,
+    "season": 0,
+    "city": 7,
+    "date": 0,
+    "team1": 0,
+    "team2": 0,
+    "toss_winner": 0,
+    "toss_decision": 0,
+    "result": 0,
+    "dl_applied": 0,
+    "winner": 3,
+    "win_by_runs": 0,
+    "win_by_wickets": 0,
+    "player_of_match": 3,
+    "venue": 0,
+    "umpire1": 1,
+    "umpire2": 1,
+    "umpire3": 636
+  },
+  "unique_values_by_column": {
+    "id": 636,
+    "season": 10,
+    "city": 30,
+    "date": 450,
+    "team1": 14,
+    "team2": 14,
+    "toss_winner": 14,
+    "toss_decision": 2,
+    "result": 3,
+    "dl_applied": 2,
+    "winner": 14,
+    "win_by_runs": 86,
+    "win_by_wickets": 11,
+    "player_of_match": 201,
+    "venue": 35,
+    "umpire1": 44,
+    "umpire2": 45,
+    "umpire3": 0
+  },
+  "numeric_patterns": [
+    {
+      "column_name": "id",
+      "mean": 318.5,
+      "median": 318.5,
+      "std_dev": 183.7417,
+      "min": 1,
+      "max": 636,
+      "zero_values": 0,
+      "outlier_count_iqr": 0
+    },
+    {
+      "column_name": "season",
+      "mean": 2012.4906,
+      "median": 2012.0,
+      "std_dev": 2.773,
+      "min": 2008,
+      "max": 2017,
+      "zero_values": 0,
+      "outlier_count_iqr": 0
+    },
+    {
+      "column_name": "dl_applied",
+      "mean": 0.0252,
+      "median": 0.0,
+      "std_dev": 0.1567,
+      "min": 0,
+      "max": 1,
+      "zero_values": 620,
+      "outlier_count_iqr": 0
+    },
+    {
+      "column_name": "win_by_runs",
+      "mean": 13.6824,
+      "median": 0.0,
+      "std_dev": 23.9089,
+      "min": 0,
+      "max": 146,
+      "zero_values": 349,
+      "outlier_count_iqr": 47
+    },
+    {
+      "column_name": "win_by_wickets",
+      "mean": 3.3726,
+      "median": 4.0,
+      "std_dev": 3.4203,
+      "min": 0,
+      "max": 10,
+      "zero_values": 297,
+      "outlier_count_iqr": 0
+    }
+  ],
+  "categorical_patterns": [
+    {
+      "column_name": "toss_decision",
+      "unique_values": 2,
+      "top_values": [
+        {
+          "value": "field",
+          "count": 363
+        },
+        {
+          "value": "bat",
+          "count": 273
+        }
+      ]
+    },
+    {
+      "column_name": "result",
+      "unique_values": 3,
+      "top_values": [
+        {
+          "value": "normal",
+          "count": 626
+        },
+        {
+          "value": "tie",
+          "count": 7
+        },
+        {
+          "value": "no result",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "column_name": "team1",
+      "unique_values": 14,
+      "top_values": [
+        {
+          "value": "Mumbai Indians",
+          "count": 82
+        },
+        {
+          "value": "Kings XI Punjab",
+          "count": 77
+        },
+        {
+          "value": "Chennai Super Kings",
+          "count": 77
+        },
+        {
+          "value": "Royal Challengers Bangalore",
+          "count": 70
+        },
+        {
+          "value": "Kolkata Knight Riders",
+          "count": 68
+        }
+      ]
+    },
+    {
+      "column_name": "team2",
+      "unique_values": 14,
+      "top_values": [
+        {
+          "value": "Delhi Daredevils",
+          "count": 84
+        },
+        {
+          "value": "Royal Challengers Bangalore",
+          "count": 82
+        },
+        {
+          "value": "Kolkata Knight Riders",
+          "count": 80
+        },
+        {
+          "value": "Mumbai Indians",
+          "count": 75
+        },
+        {
+          "value": "Kings XI Punjab",
+          "count": 71
+        }
+      ]
+    },
+    {
+      "column_name": "toss_winner",
+      "unique_values": 14,
+      "top_values": [
+        {
+          "value": "Mumbai Indians",
+          "count": 85
+        },
+        {
+          "value": "Kolkata Knight Riders",
+          "count": 78
+        },
+        {
+          "value": "Delhi Daredevils",
+          "count": 72
+        },
+        {
+          "value": "Royal Challengers Bangalore",
+          "count": 70
+        },
+        {
+          "value": "Kings XI Punjab",
+          "count": 68
+        }
+      ]
+    },
+    {
+      "column_name": "winner",
+      "unique_values": 14,
+      "top_values": [
+        {
+          "value": "Mumbai Indians",
+          "count": 92
+        },
+        {
+          "value": "Chennai Super Kings",
+          "count": 79
+        },
+        {
+          "value": "Kolkata Knight Riders",
+          "count": 77
+        },
+        {
+          "value": "Royal Challengers Bangalore",
+          "count": 73
+        },
+        {
+          "value": "Kings XI Punjab",
+          "count": 70
+        }
+      ]
+    },
+    {
+      "column_name": "city",
+      "unique_values": 30,
+      "top_values": [
+        {
+          "value": "Mumbai",
+          "count": 85
+        },
+        {
+          "value": "Bangalore",
+          "count": 66
+        },
+        {
+          "value": "Kolkata",
+          "count": 61
+        },
+        {
+          "value": "Delhi",
+          "count": 60
+        },
+        {
+          "value": "Hyderabad",
+          "count": 49
+        }
+      ]
+    },
+    {
+      "column_name": "venue",
+      "unique_values": 35,
+      "top_values": [
+        {
+          "value": "M Chinnaswamy Stadium",
+          "count": 66
+        },
+        {
+          "value": "Eden Gardens",
+          "count": 61
+        },
+        {
+          "value": "Feroz Shah Kotla",
+          "count": 60
+        },
+        {
+          "value": "Wankhede Stadium",
+          "count": 57
+        },
+        {
+          "value": "Rajiv Gandhi International Stadium, Uppal",
+          "count": 49
+        }
+      ]
+    },
+    {
+      "column_name": "umpire1",
+      "unique_values": 44,
+      "top_values": [
+        {
+          "value": "HDPK Dharmasena",
+          "count": 73
+        },
+        {
+          "value": "Asad Rauf",
+          "count": 51
+        },
+        {
+          "value": "AK Chaudhary",
+          "count": 43
+        },
+        {
+          "value": "Aleem Dar",
+          "count": 38
+        },
+        {
+          "value": "BF Bowden",
+          "count": 37
+        }
+      ]
+    },
+    {
+      "column_name": "umpire2",
+      "unique_values": 45,
+      "top_values": [
+        {
+          "value": "SJA Taufel",
+          "count": 54
+        },
+        {
+          "value": "C Shamshuddin",
+          "count": 50
+        },
+        {
+          "value": "S Ravi",
+          "count": 49
+        },
+        {
+          "value": "RJ Tucker",
+          "count": 38
+        },
+        {
+          "value": "CK Nandan",
+          "count": 36
+        }
+      ]
+    }
+  ],
+  "datetime_patterns": [],
+  "strongest_correlations": [
+    {
+      "column_a": "win_by_runs",
+      "column_b": "win_by_wickets",
+      "correlation": -0.5652
+    },
+    {
+      "column_a": "season",
+      "column_b": "id",
+      "correlation": 0.4711
+    },
+    {
+      "column_a": "dl_applied",
+      "column_b": "id",
+      "correlation": 0.0243
+    },
+    {
+      "column_a": "win_by_runs",
+      "column_b": "season",
+      "correlation": -0.0168
+    },
+    {
+      "column_a": "win_by_wickets",
+      "column_b": "id",
+      "correlation": -0.0155
+    },
+    {
+      "column_a": "win_by_wickets",
+      "column_b": "dl_applied",
+      "correlation": -0.0116
+    },
+    {
+      "column_a": "win_by_runs",
+      "column_b": "dl_applied",
+      "correlation": -0.0109
+    },
+    {
+      "column_a": "win_by_runs",
+      "column_b": "id",
+      "correlation": -0.0103
+    },
+    {
+      "column_a": "season",
+      "column_b": "dl_applied",
+      "correlation": 0.0042
+    },
+    {
+      "column_a": "win_by_wickets",
+      "column_b": "season",
+      "correlation": -0.0007
+    }
+  ],
+  "visualizations": [
+    {
+      "chart_type": "bar",
+      "status": "created",
+      "column": "toss_decision",
+      "metric": "win_by_runs",
+      "aggregation": "mean",
+      "title": "Average win_by_runs by toss_decision",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\matches\\charts\\bar_chart.png"
+    },
+    {
+      "chart_type": "pie",
+      "status": "created",
+      "column": "result",
+      "metric": "record_share",
+      "aggregation": "count",
+      "title": "Share of records by result",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\matches\\charts\\pie_chart.png"
+    },
+    {
+      "chart_type": "line",
+      "status": "skipped",
+      "reason": "No datetime column with enough values to plot a trend."
+    },
+    {
+      "chart_type": "scatter",
+      "status": "created",
+      "columns": [
+        "win_by_runs",
+        "win_by_wickets"
+      ],
+      "metric": [
+        "win_by_runs",
+        "win_by_wickets"
+      ],
+      "title": "win_by_wickets versus win_by_runs",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\matches\\charts\\scatter_plot.png"
+    },
+    {
+      "chart_type": "histogram",
+      "status": "created",
+      "column": "season",
+      "metric": "season",
+      "title": "Distribution of season",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\matches\\charts\\histogram.png"
+    },
+    {
+      "chart_type": "box",
+      "status": "created",
+      "column": "dl_applied",
+      "group_by": "toss_decision",
+      "metric": "dl_applied",
+      "title": "Distribution of dl_applied across toss_decision",
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\matches\\charts\\box_plot.png"
+    },
+    {
+      "chart_type": "heatmap",
+      "status": "created",
+      "columns": [
+        "win_by_runs",
+        "win_by_wickets",
+        "season",
+        "dl_applied",
+        "id"
+      ],
+      "file": "C:\\Users\\shash\\OneDrive\\Documents\\New project\\project 1 bugendaitech\\outputs\\matches\\charts\\correlation_heatmap.png"
+    }
+  ]
+}

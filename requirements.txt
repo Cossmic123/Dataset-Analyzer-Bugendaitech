@@ -1,0 +1,10 @@
+# Core libraries used by dataset_analyzer.py
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.13
+
+# Excel file support (.xlsx, .xls)
+openpyxl>=3.1
+
+# Jupyter Notebook support
+notebook>=7.0
